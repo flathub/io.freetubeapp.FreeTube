@@ -78,9 +78,13 @@
   </requires>
 
   <releases>
+    <release version="v0.26.1-beta" date="2026-12-11">
+      <url type="details">https://github.com/FreeTubeApp/FreeTube/releases/tag/v0.26.1-beta</url>
+      <description></description>
+    </release>
     <release version="v0.26.0-beta" date="2026-11-02">
       <url type="details">https://github.com/FreeTubeApp/FreeTube/releases/tag/v0.26.0-beta</url>
-      <description></description>
+      <description/>
     </release>
     <release version="v0.25.3-beta" date="2026-08-28">
       <url type="details">https://github.com/FreeTubeApp/FreeTube/releases/tag/v0.25.3-beta</url>
