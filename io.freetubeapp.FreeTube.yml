@@ -27,8 +27,8 @@ modules:
         only-arches:
           - x86_64
         url: 
-          https://github.com/FreeTubeApp/FreeTube/releases/download/v0.26.0-beta/freetube-0.26.0-beta-linux-x64-portable.zip
-        sha256: 1fc96c7d3b7c7574e87f2549ba1686c3ddc04232f2ebae848be0b6763a6a741d
+          https://github.com/FreeTubeApp/FreeTube/releases/download/v0.26.1-beta/freetube-0.26.1-beta-linux-x64-portable.zip
+        sha256: 9c1f2f219fe95c76ff5f038078b09879aa089be09fffaa2cff0559144a39eb0d
         x-checker-data:
           is-main-source: true
           type: json
@@ -42,8 +42,8 @@ modules:
         only-arches:
           - aarch64
         url: 
-          https://github.com/FreeTubeApp/FreeTube/releases/download/v0.26.0-beta/freetube-0.26.0-beta-linux-arm64-portable.zip
-        sha256: 3eaf3e68c502857c1c8e033b84987deee39ba5e89cdec06b86566240c7cbb37b
+          https://github.com/FreeTubeApp/FreeTube/releases/download/v0.26.1-beta/freetube-0.26.1-beta-linux-arm64-portable.zip
+        sha256: 51996737009fb9a07fe792ffa6ab8396493ffcece80b8f8ddf746e8e7e3cbb0b
         x-checker-data:
           is-main-source: true
           type: json
